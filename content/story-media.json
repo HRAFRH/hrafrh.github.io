@@ -178,5 +178,25 @@
       "duration": 35,
       "date": "15 November 2026"
     }
+  ],
+  "farasha-x4": [
+    {
+      "file": "media/farasha-x4/setup-check.mp4",
+      "poster": "media/farasha-x4/setup-check.jpg",
+      "title": "Working at the open airframe",
+      "caption": "Outdoor configuration and installation checks on the real prototype."
+    },
+    {
+      "file": "media/farasha-x4/outdoor-check.mp4",
+      "poster": "media/farasha-x4/outdoor-check.jpg",
+      "title": "Controller and aircraft setup",
+      "caption": "A short setup recording, not a measured flight-performance test."
+    },
+    {
+      "file": "media/farasha-x4/controller-and-airframe.mp4",
+      "poster": "media/farasha-x4/controller-and-airframe.jpg",
+      "title": "Controller-side view",
+      "caption": "Aircraft and controller during preparation checks."
+    }
   ]
 }

@@ -1,5 +1,55 @@
 [
   {
+    "id": "farasha-x4-from-cad-to-outdoor-checks",
+    "case": "farasha-x4",
+    "date": "2026-11-28",
+    "title": "FARASHA X4: bringing the CAD and the real build together",
+    "intro": "The work behind a serviceable quadcopter prototype, from printed interfaces to electronics installation and outdoor setup.",
+    "sections": [
+      [
+        "Start with the interfaces",
+        "On this project I worked across the mechanical and electrical interfaces instead of treating the frame and avionics as separate tasks. The carbon arms, motor mounts, ESC holders and landing structure all needed to fit into a serviceable assembly."
+      ],
+      [
+        "Make the electronics accessible",
+        "The removable cover exposes the installed wiring and equipment. I used the build and CAD iterations to work through mounting, cable routing and access, including how an ESC could be installed without losing cooling or tool access."
+      ],
+      [
+        "Check the real prototype",
+        "The 28 November recordings show me working at the aircraft and with the controller during outdoor setup. They complement the design views, while keeping a clear distinction between an assembled prototype and a fully validated aircraft."
+      ],
+      [
+        "What this work taught me",
+        "A clean CAD model is only one part of the job. Assembly sequence, cable space and access for inspection have to survive contact with the real hardware. The project record keeps both the design iterations and the physical checks visible."
+      ]
+    ]
+  },
+  {
+    "id": "foam-aircraft-from-design-to-cutting-plan",
+    "case": "foam-twin-tractor",
+    "date": "2026-11-19",
+    "title": "A foam fixed-wing aircraft: turning a concept into workshop steps",
+    "intro": "A civilian twin-tractor design study focused on accessible construction, foam profiles and a usable cutting sequence.",
+    "sections": [
+      [
+        "Define the build approach",
+        "I set the project around a twin-tractor aircraft with foam construction and tube reinforcement. I wanted the wings, tail and accessible fuselage to be considered together, with space for the proposed onboard equipment."
+      ],
+      [
+        "Work back from material and assembly",
+        "The design work included stock layouts, profile guides and a staged cutting sequence. I reviewed how the parts would come out of the available foam rather than stopping at the outside shape of the aircraft."
+      ],
+      [
+        "Keep the evidence level clear",
+        "The illustrations are design and manufacturing-planning outputs developed with AI assistance. They do not demonstrate aerodynamic optimisation, structural qualification or successful flight. The latest cutting sheets cover wing and tail preparation; they are not a complete aircraft manufacturing release."
+      ],
+      [
+        "Prepare the next physical checks",
+        "The next steps depend on the actual foam, machine capability and interface fit. Mass, balance, joints and launch feasibility need verification on real hardware before performance claims can be made."
+      ]
+    ]
+  },
+  {
     "id": "rplidar-lidar-build-log",
     "case": "rplidar-obstacle-avoidance",
     "title": "RPLidar obstacle avoidance on PX4 and ArduPilot: the complete build log",

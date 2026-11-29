@@ -1667,5 +1667,83 @@
       ]
     },
     "log_url": "../../blog/rplidar-lidar-build-log/"
+  },
+  {
+    "id": "farasha-x4",
+    "title": "FARASHA X4: airframe prototyping and avionics integration",
+    "domain": "air",
+    "category": "Multirotor / Prototype development",
+    "context": "Farasha Systems engineering",
+    "status": "Prototype assembly and outdoor setup checks documented",
+    "problem": "I wanted the mechanical design, electronics installation and maintenance access to work together in one quadcopter prototype.",
+    "contribution": "I worked on the airframe interfaces, motor and ESC installation, electronics enclosure and cable routing, using CAD iterations and physical assembly checks to refine the build.",
+    "delivery": "A documented prototype with carbon-tube arms, printed interfaces, an accessible electronics compartment and outdoor setup recordings.",
+    "scope": "The photographs show the real prototype. CAD views show design iterations and may differ from the installed revision. The selected recordings document setup and handling checks, not a validated endurance, payload or autonomous mission result. CAD and documentation were developed with AI assistance; physical fit and test evidence are identified separately.",
+    "image": "media/farasha-x4/airframe-overview.jpg",
+    "caption": "The real FARASHA X4 prototype during outdoor setup on 28 November 2026.",
+    "photo_verified": true,
+    "tags": [
+      "UAV integration",
+      "CAD iteration",
+      "3D printing",
+      "Carbon-tube airframe",
+      "ESC installation",
+      "Wiring access",
+      "Prototype checks"
+    ],
+    "gallery": [
+      {
+        "src": "media/farasha-x4/electronics-open.jpg",
+        "title": "Accessible electronics",
+        "caption": "Open electronics compartment on the assembled prototype."
+      },
+      {
+        "src": "media/farasha-x4/assembly-cad.png",
+        "title": "CAD assembly",
+        "caption": "CAD assembly reference, shown separately from the physical prototype revision."
+      },
+      {
+        "src": "media/farasha-x4/esc-mount-cad.png",
+        "title": "Motor and ESC interfaces",
+        "caption": "Design-stage view of an ESC-holder iteration and its mounting interfaces."
+      }
+    ],
+    "papers": []
+  },
+  {
+    "id": "foam-twin-tractor",
+    "title": "Foam-and-tube fixed-wing UAV: design and fabrication planning",
+    "domain": "air",
+    "category": "Fixed-wing / Civilian prototype design",
+    "context": "Aircraft design and workshop preparation",
+    "status": "Design study and fabrication guides; flight performance not validated",
+    "problem": "I explored a modular fixed-wing aircraft that could be built from cut foam and reinforcing tubes while keeping the fuselage accessible for equipment installation.",
+    "contribution": "I defined the twin-tractor configuration and equipment allowance, then iterated the CAD, material layout and foam-cutting documentation with AI-assisted design support.",
+    "delivery": "A design and workshop package covering foam profiles, stock layouts, cutting sequences and assembly planning.",
+    "scope": "This is a design and fabrication-planning record, not a completed or flight-tested aircraft. Early geometry and mass budgets evolved during the project and are not published as measured performance. The latest illustrated cutting package covers wings and tail, not a complete fuselage release. Machine capability, material properties, structural interfaces and launch feasibility still require physical verification.",
+    "image": "media/foam-twin-tractor/profile_in_blank_1.png",
+    "image_kind": "diagram",
+    "caption": "Design-stage wing profile within a foam blank, with the proposed cutting sequence.",
+    "photo_verified": false,
+    "tags": [
+      "Fixed-wing UAV",
+      "Twin tractor",
+      "Foam fabrication",
+      "Carbon-tube reinforcement",
+      "CAD",
+      "Manufacturing documentation",
+      "AI-assisted design"
+    ],
+    "gallery": [
+      {
+        "src": "media/foam-twin-tractor/profile_in_blank_4.png",
+        "caption": "Another stage from the wing and tail cutting workflow."
+      },
+      {
+        "src": "media/foam-twin-tractor/wings_inside_stock_1.png",
+        "caption": "Foam-stock layout study for preparing wing panels."
+      }
+    ],
+    "papers": []
   }
 ]

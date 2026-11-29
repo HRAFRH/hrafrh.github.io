@@ -29,18 +29,26 @@
   "experience": [
     {
       "company": "FARASHA SYSTEMS | Rabat, Morocco",
-      "title": "Electronics Team Manager",
+      "title": "Electronic Team Manager",
       "dates": "Mar 2026 - Present",
       "bullets": [
-        "Lead avionics architecture, component selection and cross-functional integration. Coordinate validation, field troubleshooting and technical delivery across electronics, embedded, RF and mechanical teams."
+        "I lead electronics and systems integration for autonomous UAV projects, coordinating the hardware work with the wider engineering team."
       ]
     },
     {
       "company": "FARASHA SYSTEMS | Rabat, Morocco",
-      "title": "UAV & Avionics Systems Engineer",
-      "dates": "Aug 2025 - Mar 2026",
+      "title": "Avionics System Engineer",
+      "dates": "Aug 2025 - Present",
       "bullets": [
-        "Integrated aerial and maritime platforms, covering autopilots, sensors, payloads and power systems from simulation and bench checks through flight and water trials."
+        "I integrate autopilots, sensors, communications and power systems, and support bench checks, field setup and troubleshooting."
+      ]
+    },
+    {
+      "company": "FARASHA SYSTEMS | Rabat, Morocco",
+      "title": "Intern",
+      "dates": "Feb 2025 - Jul 2025",
+      "bullets": [
+        "I supported UAV and embedded-systems engineering during my internship."
       ]
     },
     {

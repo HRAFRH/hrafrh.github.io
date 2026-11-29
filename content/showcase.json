@@ -1,5 +1,7 @@
 {
   "main_projects": [
+    "farasha-x4",
+    "foam-twin-tractor",
     "multirotor-simulation",
     "cobra-vtol",
     "inav-fixed-wing",
@@ -41,7 +43,9 @@
     "vision": "Embedded vision and camera payloads",
     "inav-fixed-wing": "Volantex Ranger: INAV yaw troubleshooting",
     "multirotor-simulation": "Gazebo and autopilot simulation development",
-    "cobra-vtol": "Cobra VTOL build and integration"
+    "cobra-vtol": "Cobra VTOL build and integration",
+    "farasha-x4": "FARASHA X4: airframe prototyping and avionics integration",
+    "foam-twin-tractor": "Foam-and-tube fixed-wing UAV: design and fabrication planning"
   },
-  "story_count": 31
+  "story_count": 33
 }

@@ -16,7 +16,8 @@
       "mini-talon-simulation",
       "inav-fixed-wing",
       "multirotor-simulation",
-      "cobra-vtol"
+      "cobra-vtol",
+      "foam-twin-tractor"
     ],
     "stages": [
       [
@@ -60,7 +61,8 @@
       "px4-yaw-diagnostics",
       "skybrush-stability",
       "agricultural-uav-design",
-      "fpv-speedybee-log-review"
+      "fpv-speedybee-log-review",
+      "farasha-x4"
     ],
     "stages": [
       [
