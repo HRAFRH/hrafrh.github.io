@@ -1669,18 +1669,18 @@
     "log_url": "../../blog/rplidar-lidar-build-log/"
   },
   {
-    "id": "farasha-x4",
-    "title": "FARASHA X4: airframe prototyping and avionics integration",
+    "id": "arrow-x4",
+    "title": "Arrow X4: 22-inch quadcopter development and flight analysis",
     "domain": "air",
     "category": "Multirotor / Prototype development",
     "context": "Farasha Systems engineering",
-    "status": "Prototype assembly and outdoor setup checks documented",
-    "problem": "I wanted the mechanical design, electronics installation and maintenance access to work together in one quadcopter prototype.",
-    "contribution": "I worked on the airframe interfaces, motor and ESC installation, electronics enclosure and cable routing, using CAD iterations and physical assembly checks to refine the build.",
-    "delivery": "A documented prototype with carbon-tube arms, printed interfaces, an accessible electronics compartment and outdoor setup recordings.",
-    "scope": "The photographs show the real prototype. CAD views show design iterations and may differ from the installed revision. The selected recordings document setup and handling checks, not a validated endurance, payload or autonomous mission result. CAD and documentation were developed with AI assistance; physical fit and test evidence are identified separately.",
-    "image": "media/farasha-x4/airframe-overview.jpg",
-    "caption": "The real FARASHA X4 prototype during outdoor setup on 28 November 2026.",
+    "status": "Prototype built; first-flight incident reviewed; later flight reported",
+    "problem": "I designed and assembled a 22-inch Quad X prototype with a carbon-tube frame, printed equipment mounts and Cube Orange+ avionics, then investigated a first-flight loss of control using video and ArduPilot DataFlash logs.",
+    "contribution": "I developed the airframe interfaces and equipment mounts, integrated the autopilot, radio and power wiring, and prepared the prototype for field testing. After the incident, I compared motor commands, attitude tracking and battery measurements to define the checks needed before further validation.",
+    "delivery": "An assembled prototype, a documented CAD revision trail, workshop and field photographs, flight footage and a review of the first-flight DataFlash log.",
+    "scope": "This record includes a real flight incident, not only setup checks. The supplied log and parameter snapshot support the plotted findings; they do not identify the exact failed motor, ESC, propeller or connector. Later CAD fit-test concepts are distinguished from installed hardware. A longer subsequent flight with two batteries in parallel is reported by me and remains a separate stage awaiting its own log review.",
+    "image": "media/arrow-x4/airframe-overview.jpg",
+    "caption": "Arrow X4 prototype during the outdoor test campaign. Identifying background details are concealed.",
     "photo_verified": true,
     "tags": [
       "UAV integration",
@@ -1693,22 +1693,135 @@
     ],
     "gallery": [
       {
-        "src": "media/farasha-x4/electronics-open.jpg",
-        "title": "Accessible electronics",
-        "caption": "Open electronics compartment on the assembled prototype."
+        "src": "media/arrow-x4/electronics-open.jpg",
+        "caption": "Open electronics compartment during integration."
       },
       {
-        "src": "media/farasha-x4/assembly-cad.png",
-        "title": "CAD assembly",
-        "caption": "CAD assembly reference, shown separately from the physical prototype revision."
+        "src": "media/arrow-x4/open-enclosure.jpg",
+        "caption": "Accessible enclosure and arm interfaces on the assembled prototype."
       },
       {
-        "src": "media/farasha-x4/esc-mount-cad.png",
-        "title": "Motor and ESC interfaces",
-        "caption": "Design-stage view of an ESC-holder iteration and its mounting interfaces."
+        "src": "media/arrow-x4/workshop-01.jpg",
+        "caption": "Workshop assembly of the carbon-tube structure and landing gear."
+      },
+      {
+        "src": "media/arrow-x4/workshop-02.jpg",
+        "caption": "Flight-controller installation inside the equipment enclosure."
+      },
+      {
+        "src": "media/arrow-x4/workshop-03.jpg",
+        "caption": "Arm tubes and printed interfaces prepared for assembly."
+      },
+      {
+        "src": "media/arrow-x4/workshop-04.jpg",
+        "caption": "Workshop integration before the outdoor test session."
+      },
+      {
+        "src": "media/arrow-x4/workshop-05.jpg",
+        "caption": "Ground-station and avionics bench setup."
+      },
+      {
+        "src": "media/arrow-x4/workshop-06.jpg",
+        "caption": "Internal power distribution, wiring and onboard electronics."
+      },
+      {
+        "src": "media/arrow-x4/workshop-07.jpg",
+        "caption": "A closer view of the installed wiring and electronics."
+      },
+      {
+        "src": "media/arrow-x4/hands-on-checks.jpg",
+        "caption": "Hands-on field checks; identifying background details concealed."
+      },
+      {
+        "src": "media/arrow-x4/operator-and-prototype.jpg",
+        "caption": "Operator and assembled prototype during the test campaign."
+      },
+      {
+        "src": "media/arrow-x4/configuration-at-airframe.jpg",
+        "caption": "Configuration work at the airframe."
+      },
+      {
+        "src": "media/arrow-x4/post-incident-airframe.jpg",
+        "caption": "Airframe following an incident during the test campaign."
+      },
+      {
+        "src": "media/arrow-x4/avionics-close-up.jpg",
+        "caption": "Top view of the accessible electronics installation."
+      },
+      {
+        "src": "media/arrow-x4/power-and-wiring.jpg",
+        "caption": "Power and signal routing in the open enclosure."
       }
     ],
-    "papers": []
+    "papers": [],
+    "cad_gallery": [
+      {
+        "src": "media/arrow-x4/cad-01.png",
+        "caption": "Motor mount design, V6 reference."
+      },
+      {
+        "src": "media/arrow-x4/cad-02.png",
+        "caption": "Battery support and retention CAD revisions."
+      },
+      {
+        "src": "media/arrow-x4/cad-03.jpg",
+        "caption": "Landing-gear revision overview."
+      },
+      {
+        "src": "media/arrow-x4/cad-04.png",
+        "caption": "ESC cradle and access features, corrected R2 design."
+      },
+      {
+        "src": "media/arrow-x4/cad-05.png",
+        "caption": "Cable-aware ESC cover concept, R10 fit-test stage."
+      },
+      {
+        "src": "media/arrow-x4/cad-06.png",
+        "caption": "Front-bay datalink mount concept, fit-test stage."
+      },
+      {
+        "src": "media/arrow-x4/cad-07.png",
+        "caption": "Removable LiDAR carrier concept, fit-test stage; not claimed as flown."
+      },
+      {
+        "src": "media/arrow-x4/cad-08.png",
+        "caption": "Tube-entry cable guide, fit-test stage."
+      },
+      {
+        "src": "media/arrow-x4/cad-09.png",
+        "caption": "Receiver cradle and harness anchor concept."
+      },
+      {
+        "src": "media/arrow-x4/cad-10.png",
+        "caption": "Companion-computer frame and cable strain relief concept."
+      },
+      {
+        "src": "media/arrow-x4/cad-11.png",
+        "caption": "Full CAD assembly and print-set overview; design revision may differ from the flight article."
+      }
+    ],
+    "overview": [
+      [
+        "Airframe",
+        "Quad X, 22-inch propellers, carbon-tube arms, printed interfaces and serviceable enclosure."
+      ],
+      [
+        "Propulsion",
+        "Four T-Motor U7 V2 420 KV motors are listed in the supplied build report. ESC cradle CAD is for the Alpha 60A; installed ESC identity is not independently established by the log."
+      ],
+      [
+        "Flight control",
+        "Cube Orange+ running ArduCopter 4.7.2 is identified by the supplied flight log. Motor outputs are mapped to channels 9-12."
+      ],
+      [
+        "Navigation and radio",
+        "u-blox and DroneCAN GPS detection, plus a CRSF RC link, are recorded in the log. The build report also describes SiK telemetry and SIYI/ELRS integration work."
+      ],
+      [
+        "Power",
+        "6S system in the supplied report. Battery count for this log is not established by the telemetry. The later two-pack parallel flight is documented separately below."
+      ]
+    ]
   },
   {
     "id": "foam-twin-tractor",

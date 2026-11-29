@@ -179,24 +179,42 @@
       "date": "15 November 2026"
     }
   ],
-  "farasha-x4": [
+  "arrow-x4": [
     {
-      "file": "media/farasha-x4/setup-check.mp4",
-      "poster": "media/farasha-x4/setup-check.jpg",
-      "title": "Working at the open airframe",
-      "caption": "Outdoor configuration and installation checks on the real prototype."
+      "file": "media/arrow-x4/setup-check.mp4",
+      "poster": "media/arrow-x4/setup-check.jpg",
+      "title": "Hands-on setup",
+      "caption": "Integration work at the open aircraft. Background details concealed; audio removed."
     },
     {
-      "file": "media/farasha-x4/outdoor-check.mp4",
-      "poster": "media/farasha-x4/outdoor-check.jpg",
-      "title": "Controller and aircraft setup",
-      "caption": "A short setup recording, not a measured flight-performance test."
+      "file": "media/arrow-x4/open-electronics-tour.mp4",
+      "poster": "media/arrow-x4/open-electronics-tour.jpg",
+      "title": "Open electronics tour",
+      "caption": "Walkaround of the accessible avionics compartment."
     },
     {
-      "file": "media/farasha-x4/controller-and-airframe.mp4",
-      "poster": "media/farasha-x4/controller-and-airframe.jpg",
-      "title": "Controller-side view",
-      "caption": "Aircraft and controller during preparation checks."
+      "file": "media/arrow-x4/outdoor-check.mp4",
+      "poster": "media/arrow-x4/outdoor-check.jpg",
+      "title": "Controller and aircraft preparation",
+      "caption": "Field preparation during the first test campaign."
+    },
+    {
+      "file": "media/arrow-x4/controller-and-airframe.mp4",
+      "poster": "media/arrow-x4/controller-and-airframe.jpg",
+      "title": "Controller-side hardware view",
+      "caption": "Close view of the aircraft and control equipment."
+    },
+    {
+      "file": "media/arrow-x4/first-flight-incident.mp4",
+      "poster": "media/arrow-x4/first-flight-incident.jpg",
+      "title": "Flight incident and recovery",
+      "caption": "Airborne motion, overturn and inspection from the first test campaign. Exact association with Log 9 is not established."
+    },
+    {
+      "file": "media/arrow-x4/flight-campaign-hover.mp4",
+      "poster": "media/arrow-x4/flight-campaign-hover.jpg",
+      "title": "Another flight sequence from the campaign",
+      "caption": "Longer unbroken sequence ending with an overturn. This is not presented as the later two-battery flight."
     }
   ]
 }

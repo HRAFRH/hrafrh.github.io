@@ -1,26 +1,38 @@
 [
   {
-    "id": "farasha-x4-from-cad-to-outdoor-checks",
-    "case": "farasha-x4",
+    "id": "arrow-x4-from-cad-to-outdoor-checks",
+    "case": "arrow-x4",
     "date": "2026-11-28",
-    "title": "FARASHA X4: bringing the CAD and the real build together",
-    "intro": "The work behind a serviceable quadcopter prototype, from printed interfaces to electronics installation and outdoor setup.",
+    "title": "Arrow X4: from workshop assembly to a first-flight incident review",
+    "intro": "The build, CAD changes, flight footage and log-based investigation behind a 22-inch quadcopter prototype.",
     "sections": [
       [
-        "Start with the interfaces",
-        "On this project I worked across the mechanical and electrical interfaces instead of treating the frame and avionics as separate tasks. The carbon arms, motor mounts, ESC holders and landing structure all needed to fit into a serviceable assembly."
+        "Build a system I can inspect",
+        "I worked through the arm interfaces, motor and ESC mounts, landing gear, enclosure and wiring as one system. The removable lid makes the flight controller, power wiring and equipment accessible for checks rather than hiding the installation."
       ],
       [
-        "Make the electronics accessible",
-        "The removable cover exposes the installed wiring and equipment. I used the build and CAD iterations to work through mounting, cable routing and access, including how an ESC could be installed without losing cooling or tool access."
+        "Use CAD to resolve installation details",
+        "The revision trail covers the V6 motor mount, corrected ESC cradle, cable-return covers and later receiver, datalink, LiDAR and companion-computer mounting concepts. The gallery separates workshop hardware from fit-test CAD; a rendered component is not proof that it was installed or flown."
       ],
       [
-        "Check the real prototype",
-        "The 28 November recordings show me working at the aircraft and with the controller during outdoor setup. They complement the design views, while keeping a clear distinction between an assembled prototype and a fully validated aircraft."
+        "Record the flight honestly",
+        "The campaign footage includes airborne operation and an overturning incident. I keep the incident visible because the useful engineering work includes investigating what went wrong. The available clips are not time-synchronised to Log 9, so I do not claim a frame-by-frame match between the video and the plotted event."
       ],
       [
-        "What this work taught me",
-        "A clean CAD model is only one part of the job. Assembly sequence, cable space and access for inspection have to survive contact with the real hardware. The project record keeps both the design iterations and the physical checks visible."
+        "Read commands alongside aircraft motion",
+        "In Log 9, motor 4 output reaches approximately 1949 microseconds near 95 seconds after boot. A large attitude departure follows. Battery voltage reaches approximately 19.32 V and current peaks near 75.7 A during the airborne interval. Command saturation supports a loss-of-authority hypothesis; it is not an RPM or thrust measurement."
+      ],
+      [
+        "Separate a finding from its possible cause",
+        "The supplied deck attributes the event to corner-4 thrust loss with a weak power path contributing. I present that as the report interpretation. Propeller retention, motor, ESC, wiring and power delivery still require physical checks before naming a failed component. A voltage/current regression gives an apparent slope near 66.9 milliohms, not an isolated battery-resistance measurement."
+      ],
+      [
+        "Correct the configuration record",
+        "Both the supplied log and text snapshot show BATT_CAPACITY at 3300 mAh, whereas the presentation describes 25000 mAh. I retain the actual snapshot value and flag the discrepancy rather than claim the larger setting was confirmed for this flight. The stored capacity is not proof of the physical pack capacity. Both recorded battery failsafe actions are zero."
+      ],
+      [
+        "Follow the next flight as a separate stage",
+        "After this first-flight stage, I made a longer flight with two batteries in parallel. This is my reported next step, not a performance result derived from Log 9. Its own log, battery setup and outcome need a separate comparison before I can say what changed or whether the earlier fault was resolved."
       ]
     ]
   },
