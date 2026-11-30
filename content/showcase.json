@@ -45,7 +45,7 @@
     "multirotor-simulation": "Gazebo and autopilot simulation development",
     "cobra-vtol": "Cobra VTOL build and integration",
     "arrow-x4": "Arrow X4: 22-inch quadcopter development and flight analysis",
-    "foam-twin-tractor": "Foam-and-tube fixed-wing UAV: design and fabrication planning"
+    "foam-twin-tractor": "FW26: modular fixed-wing design and fabrication planning"
   },
   "story_count": 33
 }

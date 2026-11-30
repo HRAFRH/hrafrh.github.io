@@ -40,24 +40,28 @@
     "id": "foam-aircraft-from-design-to-cutting-plan",
     "case": "foam-twin-tractor",
     "date": "2026-11-19",
-    "title": "A foam fixed-wing aircraft: turning a concept into workshop steps",
-    "intro": "A civilian twin-tractor design study focused on accessible construction, foam profiles and a usable cutting sequence.",
+    "title": "FW26: from aircraft layout to workshop and simulator integration",
+    "intro": "How I developed the aircraft configuration into an accessible mechanical layout, documented fabrication steps and carried the model into Gazebo.",
     "sections": [
       [
-        "Define the build approach",
-        "I set the project around a twin-tractor aircraft with foam construction and tube reinforcement. I wanted the wings, tail and accessible fuselage to be considered together, with space for the proposed onboard equipment."
+        "An airframe that stays accessible",
+        "I started with the aircraft layout and equipment allowance, then worked through revisions of the structure. The current R08 uses two longitudinal rails with foam wings and tail, two tractor motors and a conventional tail. It supersedes the earlier foam-fuselage concept."
       ],
       [
-        "Work back from material and assembly",
-        "The design work included stock layouts, profile guides and a staged cutting sequence. I reviewed how the parts would come out of the available foam rather than stopping at the outside shape of the aircraft."
+        "Work through the interfaces",
+        "I reviewed the wing joints, motor supports, tail frame and equipment deck together. Exploded views make the intended assembly visible. The package also separates printed fit-test clamps from the intended CNC aluminium structural parts. A digital clearance check is not a structural qualification."
       ],
       [
-        "Keep the evidence level clear",
-        "The illustrations are design and manufacturing-planning outputs developed with AI assistance. They do not demonstrate aerodynamic optimisation, structural qualification or successful flight. The latest cutting sheets cover wing and tail preparation; they are not a complete aircraft manufacturing release."
+        "Make the material plan usable",
+        "I worked back from available foam blocks to rough blanks, wing panels and tail pieces. The guide separates exterior profile cutting from internal bores and pockets, which need a separate jig, machining operation or split-and-bond approach. Material density, cutting accuracy and fit remain physical checks."
       ],
       [
-        "Prepare the next physical checks",
-        "The next steps depend on the actual foam, machine capability and interface fit. Mass, balance, joints and launch feasibility need verification on real hardware before performance claims can be made."
+        "From CAD to simulator inputs",
+        "The related simulation conversation records the aircraft visible in Gazebo and motors and control surfaces moving through QGroundControl actuator tests. It also records the problem of moving actuators without aircraft motion. I kept bench testing separate from the still-unconfirmed free-flight behaviour instead of presenting actuator movement as a successful flight."
+      ],
+      [
+        "What remains to prove",
+        "The next stage is to check the actual material and interfaces, measure mass and balance, and validate the simulator flight response before making flight-performance claims. The images below are CAD and workshop outputs from the project records, not evidence that the whole aircraft has been built and flown."
       ]
     ]
   },

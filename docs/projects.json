@@ -1825,18 +1825,18 @@
   },
   {
     "id": "foam-twin-tractor",
-    "title": "Foam-and-tube fixed-wing UAV: design and fabrication planning",
+    "title": "FW26: modular fixed-wing design and fabrication planning",
     "domain": "air",
     "category": "Fixed-wing / Civilian prototype design",
     "context": "Aircraft design and workshop preparation",
-    "status": "Design study and fabrication guides; flight performance not validated",
-    "problem": "I explored a modular fixed-wing aircraft that could be built from cut foam and reinforcing tubes while keeping the fuselage accessible for equipment installation.",
-    "contribution": "I defined the twin-tractor configuration and equipment allowance, then iterated the CAD, material layout and foam-cutting documentation with AI-assisted design support.",
-    "delivery": "A design and workshop package covering foam profiles, stock layouts, cutting sequences and assembly planning.",
-    "scope": "This is a design and fabrication-planning record, not a completed or flight-tested aircraft. Early geometry and mass budgets evolved during the project and are not published as measured performance. The latest illustrated cutting package covers wings and tail, not a complete fuselage release. Machine capability, material properties, structural interfaces and launch feasibility still require physical verification.",
-    "image": "media/foam-twin-tractor/profile_in_blank_1.png",
+    "status": "CAD and fabrication preparation, with simulator actuator integration; physical flight not validated",
+    "problem": "I developed a twin-tractor fixed-wing design around foam flying surfaces and an accessible twin-rail frame, then worked through its assembly, fabrication and simulator integration.",
+    "contribution": "I defined the aircraft configuration and equipment needs, reviewed successive CAD revisions, and developed the assembly and foam-cutting workflow with AI-assisted design support.",
+    "delivery": "An editable CAD and STEP package, exploded assembly views, tube and interface references, foam-cutting guides, print-fit layouts and a Gazebo integration package.",
+    "scope": "The renders and workshop sheets document design preparation. The later simulator work reached a visible aircraft and moving actuators in Gazebo/QGroundControl, but controlled simulated flight was not confirmed. No completed physical FW26 flight, structural qualification or new aerodynamic validation is claimed.",
+    "image": "media/foam-twin-tractor/assembled_isometric.webp",
     "image_kind": "diagram",
-    "caption": "Design-stage wing profile within a foam blank, with the proposed cutting sequence.",
+    "caption": "Complete CAD assembly with two forward-facing tractor motors and conventional tail.",
     "photo_verified": false,
     "tags": [
       "Fixed-wing UAV",
@@ -1847,16 +1847,149 @@
       "Manufacturing documentation",
       "AI-assisted design"
     ],
-    "gallery": [
+    "gallery": [],
+    "papers": [],
+    "gallery_groups": [
       {
-        "src": "media/foam-twin-tractor/profile_in_blank_4.png",
-        "caption": "Another stage from the wing and tail cutting workflow."
+        "title": "Airframe layout",
+        "intro": "The current R08 CAD combines foam flying surfaces with an accessible twin-rail frame. These are design renders, not photographs of a completed aircraft.",
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/assembled_isometric.webp",
+            "caption": "Complete CAD assembly with two forward-facing tractor motors and conventional tail."
+          },
+          {
+            "src": "media/foam-twin-tractor/assembled_rear_isometric.webp",
+            "caption": "Rear view of the airframe, showing the relationship between wing, rails and tail."
+          },
+          {
+            "src": "media/foam-twin-tractor/assembled_top.webp",
+            "caption": "Top view of the twin-motor layout and equipment deck."
+          },
+          {
+            "src": "media/foam-twin-tractor/structure_isometric.webp",
+            "caption": "Frame without the foam surfaces, exposing the main load-path interfaces."
+          },
+          {
+            "src": "media/foam-twin-tractor/structure_through_foam.webp",
+            "caption": "Structural arrangement through the flying surfaces."
+          },
+          {
+            "src": "media/foam-twin-tractor/structure_top.webp",
+            "caption": "Plan view of the rails, wing spars and tail support."
+          }
+        ]
       },
       {
-        "src": "media/foam-twin-tractor/wings_inside_stock_1.png",
-        "caption": "Foam-stock layout study for preparing wing panels."
+        "title": "Mechanical interfaces and equipment",
+        "intro": "Exploded views document how the aircraft is intended to go together. Fit, material strength and manufacturing tolerances still need physical checks.",
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/joint_main_exploded.webp",
+            "caption": "Main wing joint and rail clamp, separated to show the mating parts."
+          },
+          {
+            "src": "media/foam-twin-tractor/joint_rear_exploded.webp",
+            "caption": "Rear joint and tail support interface."
+          },
+          {
+            "src": "media/foam-twin-tractor/motor_structure_exploded.webp",
+            "caption": "Motor support, reinforcement and fastener arrangement."
+          },
+          {
+            "src": "media/foam-twin-tractor/tail_frame_close.webp",
+            "caption": "Tail-frame construction and attachment points."
+          },
+          {
+            "src": "media/foam-twin-tractor/wing_root_lock.webp",
+            "caption": "Wing-root locking concept at the spar and frame interface."
+          },
+          {
+            "src": "media/foam-twin-tractor/tray_collars_exploded.webp",
+            "caption": "Equipment tray collars and rail attachment."
+          },
+          {
+            "src": "media/foam-twin-tractor/equipment_mounts.webp",
+            "caption": "Equipment deck with proposed mounting provisions."
+          },
+          {
+            "src": "media/foam-twin-tractor/payload_mount_layout.webp",
+            "caption": "Payload mounting layout on the accessible deck."
+          },
+          {
+            "src": "media/foam-twin-tractor/hinge_wire_stop_close.webp",
+            "caption": "Hinge wire and stop detail for the control surface."
+          }
+        ]
+      },
+      {
+        "title": "Workshop preparation",
+        "intro": "These sheets turn the CAD into assembly and fit-check tasks. Printed structural clamps are fit-test prototypes, not flight-qualified production parts.",
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/fw26_direct_tube_workshop_guide.webp",
+            "caption": "Tube arrangement and direct assembly references."
+          },
+          {
+            "src": "media/foam-twin-tractor/fw26_tube_sizes_and_lengths_preview.webp",
+            "caption": "Tube-size and length reference from the R08 package."
+          },
+          {
+            "src": "media/foam-twin-tractor/rail_marking_map.webp",
+            "caption": "Rail marking map for locating the main and rear interfaces."
+          },
+          {
+            "src": "media/foam-twin-tractor/plate_00_first_fit.webp",
+            "caption": "First-fit print plate for checking interfaces before further fabrication."
+          },
+          {
+            "src": "media/foam-twin-tractor/plate_01_hinges_25_pairs.webp",
+            "caption": "Grouped hinge parts in the print preparation package."
+          },
+          {
+            "src": "media/foam-twin-tractor/plate_99_structural_clamps_fit_only.webp",
+            "caption": "Structural clamp print layout, explicitly limited to fit testing."
+          }
+        ]
+      },
+      {
+        "title": "Foam stock to wing and tail",
+        "intro": "The cutting package covers wings and tail. Its faceted profiles are manufacturing geometry, not a validated aerodynamic optimisation.",
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_1.webp",
+            "caption": "Mark the stock for wing and tail rough blanks."
+          },
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_2.webp",
+            "caption": "Separate the rough blocks before profile cutting."
+          },
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_3.webp",
+            "caption": "Slice the wing blanks from the larger stock."
+          },
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_4.webp",
+            "caption": "Prepare the horizontal and vertical tail blanks."
+          },
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_5.webp",
+            "caption": "Check the separated pieces before shaping."
+          },
+          {
+            "src": "media/foam-twin-tractor/big_block_steps_6.webp",
+            "caption": "Move from rectangular blanks to the proposed profiles."
+          },
+          {
+            "src": "media/foam-twin-tractor/visual_dimensions_2.webp",
+            "caption": "Wing-panel dimensions and profile reference."
+          },
+          {
+            "src": "media/foam-twin-tractor/visual_dimensions_3.webp",
+            "caption": "Horizontal-tail and vertical-fin preparation references."
+          }
+        ]
       }
-    ],
-    "papers": []
+    ]
   }
 ]
