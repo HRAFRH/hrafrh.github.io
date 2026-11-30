@@ -1833,11 +1833,11 @@
     "domain": "air",
     "category": "Fixed-wing / Civilian prototype design",
     "context": "Aircraft design and workshop preparation",
-    "status": "CAD and fabrication preparation, with simulator actuator integration; physical flight not validated",
+    "status": "R08 CAD and workshop package; earlier CFD and launcher concepts; limited SITL trials recorded",
     "problem": "I developed a twin-tractor fixed-wing design around foam flying surfaces and an accessible twin-rail frame, then worked through its assembly, fabrication and simulator integration.",
     "contribution": "I defined the aircraft configuration and equipment needs, reviewed successive CAD revisions, and developed the assembly and foam-cutting workflow with AI-assisted design support.",
-    "delivery": "An editable CAD and STEP package, exploded assembly views, tube and interface references, foam-cutting guides, print-fit layouts and a Gazebo integration package.",
-    "scope": "The renders and workshop sheets document design preparation. The later simulator work reached a visible aircraft and moving actuators in Gazebo/QGroundControl, but controlled simulated flight was not confirmed. No completed physical FW26 flight, structural qualification or new aerodynamic validation is claimed.",
+    "delivery": "Editable CAD and STEP assemblies, workshop and foam guides, print-fit layouts, launcher concept animations, earlier SU2 CFD outputs and a Gazebo/PX4/ArduPlane integration package.",
+    "scope": "The project combines current R08 design records with explicitly labelled R05-R07 studies. A later Ubuntu runtime report records bench checks and short headless attitude trials with PX4 and ArduPlane. Mission navigation, the flight envelope, physical aircraft flight and an actual catapult launch remain unvalidated.",
     "image": "media/foam-twin-tractor/assembled_isometric.webp",
     "image_kind": "diagram",
     "caption": "Complete CAD assembly with two forward-facing tractor motors and conventional tail.",
@@ -2005,6 +2005,224 @@
           {
             "src": "media/foam-twin-tractor/qgroundcontrol-actuator-setup.webp",
             "caption": "QGroundControl actuator configuration beside the FW26 Gazebo model. This documents bench integration, not a completed flight."
+          }
+        ]
+      }
+    ],
+    "engineering_sections": [
+      {
+        "id": "launcher-development",
+        "title": "Launcher development: from long rail to compact concepts",
+        "paragraphs": [
+          "I worked through the aircraft-to-launcher interface as a separate design problem: support the structural frame, preserve propeller clearance and separate the aircraft from the equipment that remains on the ground. The recovered record includes an L01 rail-and-carriage concept, compact C01/C02 studies and a later R07 close-up animation. These are earlier design stages, not the final R08 launcher release.",
+          "The L01 package contains a feasibility model and sampled CAD clearance checks. The compact concepts explore packaging and separation, but their actuator, captive stop, release mechanism and aircraft launch loads were not qualified. The two videos below are generated CAD motion illustrations. They are not pressure, structural, CFD or flight simulations."
+        ],
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/l01-launcher-overview.webp",
+            "caption": "Earlier L01 guided-rail concept with the aircraft positioned on its carriage."
+          },
+          {
+            "src": "media/foam-twin-tractor/l01-cradle-interface.webp",
+            "caption": "Earlier aircraft-to-carriage interface study. CAD fit does not demonstrate launch-load strength."
+          }
+        ],
+        "videos": [
+          {
+            "file": "media/foam-twin-tractor/c02-concept-motion.mp4",
+            "poster": "media/foam-twin-tractor/c02-concept-motion.jpg",
+            "title": "C02 compact concept: illustrative departure",
+            "caption": "10-second generated CAD animation. The aircraft separates while ground equipment remains; internal stopping and capture remain unresolved. The source has no audio track."
+          },
+          {
+            "file": "media/foam-twin-tractor/c01-r07-concept-motion.mp4",
+            "poster": "media/foam-twin-tractor/c01-r07-concept-motion.jpg",
+            "title": "C01 launcher with R07 aircraft: close-up concept sequence",
+            "caption": "30-second generated animation showing assembly, illustrative push and separation. It does not calculate launch pressure, acceleration or flight behaviour. The source has no audio track."
+          }
+        ]
+      },
+      {
+        "id": "cfd-study",
+        "title": "CFD study: actual SU2 runs on the earlier R05 geometry",
+        "paragraphs": [
+          "The archived R05 package contains actual local SU2 8.5.0 runs, Gmsh 4.15.2 meshes, solver logs and saved pressure fields. This was an unpowered incompressible Euler study at 16 m/s, with body angles of 0 and 4 degrees and a built-in wing incidence of 2 degrees. The simplified geometry includes gross equipment and motor-support envelopes. It is not a fresh CFD analysis of the current R08 assembly.",
+          "I kept convergence and grid sensitivity visible instead of treating a successful solver exit as proof. The medium 4-degree case reached the stated residual target in 444 iterations; both coarse cases stopped at the 1,000-iteration cap before every residual met that target. Lift coefficient differed by about 10.3% between the two 4-degree grids, so mesh independence was not established.",
+          "The zero-degree case produced negative inviscid drag, which the project explicitly rejected as a physical performance prediction. This slip-wall model omits skin-friction drag, stall and propeller slipstream. The results are exploratory numerical outputs, not validated drag, endurance or launch-speed figures."
+        ],
+        "table": {
+          "headers": [
+            "R05 case",
+            "Iterations",
+            "Lift coefficient CL",
+            "All residuals below target?"
+          ],
+          "rows": [
+            [
+              "Coarse, body 0 degrees",
+              "1,000",
+              "0.2645",
+              "No"
+            ],
+            [
+              "Coarse, body 4 degrees",
+              "1,000",
+              "0.5017",
+              "No"
+            ],
+            [
+              "Medium, body 4 degrees",
+              "444",
+              "0.5591",
+              "Yes"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/r05-cfd-pressure.webp",
+            "caption": "Saved R05 medium-grid surface pressure coefficient, 4-degree body angle, unpowered Euler model."
+          },
+          {
+            "src": "media/foam-twin-tractor/r05-cfd-convergence.webp",
+            "caption": "Recorded pressure-residual and lift-coefficient histories for the three R05 cases."
+          }
+        ]
+      },
+      {
+        "id": "software-workflow",
+        "title": "Software workflow and the role of each tool",
+        "paragraphs": [
+          "The workflow has separate geometry, flow-analysis and flight-control stages. CFD does not replace autopilot simulation, and a mechanism animation does not replace a physical launcher model. Versions below describe the recovered project baseline, not a recommendation to upgrade it blindly."
+        ],
+        "table": {
+          "headers": [
+            "Tool",
+            "Role in this project",
+            "Recorded stage"
+          ],
+          "rows": [
+            [
+              "CadQuery / Python, STEP",
+              "Parametric aircraft and launcher geometry, assemblies and interfaces",
+              "Editable design package"
+            ],
+            [
+              "Gmsh 4.15.2",
+              "Volume meshes for the simplified R05 flow model",
+              "Coarse and medium meshes generated"
+            ],
+            [
+              "SU2 8.5.0",
+              "Unpowered incompressible Euler flow calculations",
+              "Three exploratory R05 cases run"
+            ],
+            [
+              "VTK / Python",
+              "Inspection of saved surface pressure fields and geometry",
+              "Pressure-field viewer included"
+            ],
+            [
+              "Ubuntu 24.04 + Gazebo Harmonic 8.15.0",
+              "CAD-derived world, sensors, joints and initial force model",
+              "Headless checks and desktop model inspection recorded"
+            ],
+            [
+              "PX4 v1.17.0 / ArduPlane 4.7.2",
+              "Autopilot software in the loop, one stack at a time",
+              "Bench checks and short attitude trials recorded"
+            ],
+            [
+              "QGroundControl + USB RC input",
+              "Actuator setup, operator interface and intended piloted workflow",
+              "Actuator GUI shown; full RC flight acceptance remains open"
+            ],
+            [
+              "Bambu Studio / X1 Carbon 3MF",
+              "Print layout and interface-fit preparation",
+              "Fit-test package; structural prototypes not qualified flight parts"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "title": "SU2 official site",
+            "url": "https://su2code.github.io/"
+          },
+          {
+            "title": "Gmsh documentation",
+            "url": "https://gmsh.info/"
+          },
+          {
+            "title": "Gazebo Harmonic documentation",
+            "url": "https://gazebosim.org/docs/harmonic/"
+          },
+          {
+            "title": "PX4 simulation documentation",
+            "url": "https://docs.px4.io/main/en/simulation/"
+          },
+          {
+            "title": "ArduPilot SITL documentation",
+            "url": "https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html"
+          },
+          {
+            "title": "QGroundControl guide",
+            "url": "https://docs.qgroundcontrol.com/master/en/"
+          }
+        ]
+      },
+      {
+        "id": "runtime-evidence",
+        "title": "What the R08 simulation actually demonstrated",
+        "paragraphs": [
+          "A later runtime report dated 17 October records execution in Ubuntu 24.04 Docker on a cloud host. It lists 293 package/schema checks, 24 standalone Gazebo bench checks and 18 ArduPlane bench checks. These counts cover different checks; they are not flight hours or physical tests. The package also records compiled plugins and both autopilot builds.",
+          "Separate PX4 STABILIZED and ArduPlane FBWA trials ran for at least 10 simulated seconds after an artificial software release. Both remained armed. This is useful evidence of limited attitude response, not a validated catapult, take-off, cruise or autonomous mission. The initial velocity step caused an estimator transient, and no independent pitot sensor was validated.",
+          "The later desktop conversation records the aircraft visible in Gazebo and motors and control surfaces responding through QGroundControl. It also records the unresolved operator workflow and the distinction between the fixed bench fixture and a freely moving aircraft. Longer flights, trim, wind, failures, navigation and physical validation remain separate work."
+        ],
+        "table": {
+          "headers": [
+            "Recorded short trial",
+            "Minimum height above world ground",
+            "Maximum absolute roll",
+            "Maximum absolute pitch"
+          ],
+          "rows": [
+            [
+              "PX4 / STABILIZED",
+              "49.97 m",
+              "0.11 degrees",
+              "11.63 degrees"
+            ],
+            [
+              "ArduPlane / FBWA",
+              "48.57 m",
+              "0.09 degrees",
+              "2.38 degrees"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/r08-software-attitude-trials.webp",
+            "caption": "Recorded short software air-start trial traces. Different throttle mappings prevent a matched-thrust comparison; navigation was not accepted."
+          }
+        ]
+      },
+      {
+        "id": "electrical-review",
+        "title": "Electrical and integration review",
+        "paragraphs": [
+          "I also worked through aircraft and ground-equipment interfaces: autopilot power, motor/servo commands, companion-computer communication and the separate ground-control architecture. These recovered diagrams belong to the earlier integrated review and retain their provisional labels. Actual equipment, current ratings, connectors and component-level circuits were not all selected.",
+          "The review identified incompatible candidate interfaces rather than silently assuming they would work together. These are architecture and review documents, not as-built wiring instructions or a released pressure-system circuit."
+        ],
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/aircraft-wiring-review.webp",
+            "caption": "Earlier aircraft wiring architecture, with unconfirmed equipment and interface ratings explicitly marked."
+          },
+          {
+            "src": "media/foam-twin-tractor/launcher-wiring-review.webp",
+            "caption": "Earlier launcher ground-equipment architecture. Functional concept only; actuator internals and selected components remained unresolved."
           }
         ]
       }

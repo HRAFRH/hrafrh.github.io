@@ -41,7 +41,7 @@
     "case": "foam-twin-tractor",
     "date": "2026-11-19",
     "title": "FW26: from aircraft layout to workshop and simulator integration",
-    "intro": "How I developed the aircraft configuration into an accessible mechanical layout, documented fabrication steps and carried the model into Gazebo.",
+    "intro": "From modular CAD and foam preparation to launcher concept animations, exploratory CFD and limited autopilot-in-the-loop trials.",
     "sections": [
       [
         "An airframe that stays accessible",
@@ -56,12 +56,12 @@
         "I worked back from available foam blocks to rough blanks, wing panels and tail pieces. The guide separates exterior profile cutting from internal bores and pockets, which need a separate jig, machining operation or split-and-bond approach. Material density, cutting accuracy and fit remain physical checks."
       ],
       [
-        "From CAD to simulator inputs",
-        "The related simulation conversation records the aircraft visible in Gazebo and motors and control surfaces moving through QGroundControl actuator tests. It also records the problem of moving actuators without aircraft motion. I kept bench testing separate from the still-unconfirmed free-flight behaviour instead of presenting actuator movement as a successful flight."
+        "Keep three kinds of simulation separate",
+        "The project developed in three distinct directions: generated launcher motion to explain mechanical intent, actual exploratory R05 CFD to examine a simplified unpowered flow model, and R08 Gazebo/autopilot trials to examine sensors and control response. I keep their revision, assumptions and evidence separate rather than presenting them as one proven flight result."
       ],
       [
-        "What remains to prove",
-        "The next stage is to check the actual material and interfaces, measure mass and balance, and validate the simulator flight response before making flight-performance claims. The images below are CAD and workshop outputs from the project records, not evidence that the whole aircraft has been built and flown."
+        "Recover the later runtime evidence",
+        "The deeper archive search recovered a later Ubuntu runtime report and trial traces. They extend the earlier preparation record with bench checks and short PX4/ArduPlane attitude trials. They do not close the desktop RC workflow, navigation acceptance or physical launch and flight validation."
       ]
     ]
   },
