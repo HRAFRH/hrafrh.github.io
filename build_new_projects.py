@@ -36,5 +36,5 @@ print('Built new project pages, media galleries, stories and visible project car
 # Refresh only this project media in browsers that cached the earlier broad masks.
 for page in D.rglob('*.html'):
  text=page.read_text(encoding='utf-8')
- refreshed=re.sub(r'((?:src|poster|href)="[^"?]*media/arrow-x4/[^"?]+)(")',r'\1?v=20261130-original-audio\2',text)
+ refreshed=re.sub(r'((?:src|poster|href)="[^"?]*media/arrow-x4/[^"?]+)(")',r'\1?v=20261130-graded\2',text)
  if refreshed!=text:page.write_text(refreshed,encoding='utf-8')
