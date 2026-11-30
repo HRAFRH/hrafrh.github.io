@@ -184,37 +184,43 @@
       "file": "media/arrow-x4/setup-check.mp4",
       "poster": "media/arrow-x4/setup-check.jpg",
       "title": "Hands-on setup",
-      "caption": "Propeller installation and checks at the open airframe. House and number plates concealed; audio removed."
+      "caption": "Propeller installation and checks at the open airframe. House and number plates concealed; original sound retained.",
+      "audio": "Original sound retained"
     },
     {
       "file": "media/arrow-x4/open-electronics-tour.mp4",
       "poster": "media/arrow-x4/open-electronics-tour.jpg",
       "title": "Open electronics tour",
-      "caption": "Walkaround of the accessible avionics compartment."
+      "caption": "Walkaround of the accessible avionics compartment.",
+      "audio": "Original sound retained"
     },
     {
       "file": "media/arrow-x4/outdoor-check.mp4",
       "poster": "media/arrow-x4/outdoor-check.jpg",
       "title": "Controller and aircraft preparation",
-      "caption": "Field preparation during the first test campaign."
+      "caption": "Field preparation during the first test campaign.",
+      "audio": "Original sound retained"
     },
     {
       "file": "media/arrow-x4/controller-and-airframe.mp4",
       "poster": "media/arrow-x4/controller-and-airframe.jpg",
       "title": "Controller-side hardware view",
-      "caption": "Close view of the aircraft and control equipment."
+      "caption": "Close view of the aircraft and control equipment.",
+      "audio": "Original sound retained"
     },
     {
       "file": "media/arrow-x4/first-flight-incident.mp4",
       "poster": "media/arrow-x4/first-flight-incident.jpg",
       "title": "Flight incident and recovery",
-      "caption": "Airborne motion, overturn and inspection from the first test campaign. Exact association with Log 9 is not established."
+      "caption": "Airborne motion, overturn and inspection from the first test campaign. Exact association with Log 9 is not established.",
+      "audio": "Original sound retained"
     },
     {
       "file": "media/arrow-x4/flight-campaign-hover.mp4",
       "poster": "media/arrow-x4/flight-campaign-hover.jpg",
       "title": "Another flight sequence from the campaign",
-      "caption": "Longer unbroken sequence ending with an overturn. This is not presented as the later two-battery flight."
+      "caption": "Longer unbroken sequence ending with an overturn. This is not presented as the later two-battery flight.",
+      "audio": "Original sound retained"
     }
   ]
 }

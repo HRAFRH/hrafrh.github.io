@@ -1751,14 +1751,18 @@
       {
         "src": "media/arrow-x4/power-and-wiring.jpg",
         "caption": "Power and signal routing in the open enclosure."
+      },
+      {
+        "src": "media/arrow-x4/hands-on-integration-detail.jpg",
+        "caption": "Hands-on adjustment at the open electronics compartment during field preparation."
+      },
+      {
+        "src": "media/arrow-x4/airframe-side-integration.jpg",
+        "caption": "Side view of the frame, wiring access and mounted equipment during the test campaign."
       }
     ],
     "papers": [],
     "cad_gallery": [
-      {
-        "src": "media/arrow-x4/cad-01.png",
-        "caption": "Motor mount design, V6 reference."
-      },
       {
         "src": "media/arrow-x4/cad-02.png",
         "caption": "Battery support and retention CAD revisions."
