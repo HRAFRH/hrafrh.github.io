@@ -1989,6 +1989,20 @@
             "caption": "Horizontal-tail and vertical-fin preparation references."
           }
         ]
+      },
+      {
+        "title": "Simulation integration",
+        "intro": "Recovered screenshots show the R08 model loaded in Gazebo and the actuator configuration in QGroundControl. The project conversation records motor and control-surface movement, while free-flight response remained unresolved.",
+        "images": [
+          {
+            "src": "media/foam-twin-tractor/gazebo-model-integration.webp",
+            "caption": "FW26 R08 visible in Gazebo. The map and terminal are excluded from this publication copy."
+          },
+          {
+            "src": "media/foam-twin-tractor/qgroundcontrol-actuator-setup.webp",
+            "caption": "QGroundControl actuator configuration beside the FW26 Gazebo model. This documents bench integration, not a completed flight."
+          }
+        ]
       }
     ]
   }
