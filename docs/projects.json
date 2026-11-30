@@ -1680,7 +1680,7 @@
     "delivery": "An assembled prototype, a documented CAD revision trail, workshop and field photographs, flight footage and a review of the first-flight DataFlash log.",
     "scope": "This record includes a real flight incident, not only setup checks. The supplied log and parameter snapshot support the plotted findings; they do not identify the exact failed motor, ESC, propeller or connector. Later CAD fit-test concepts are distinguished from installed hardware. A longer subsequent flight with two batteries in parallel is reported by me and remains a separate stage awaiting its own log review.",
     "image": "media/arrow-x4/airframe-overview.jpg",
-    "caption": "Arrow X4 prototype during the outdoor test campaign. Identifying background details are concealed.",
+    "caption": "Arrow X4 prototype during the outdoor test campaign.",
     "photo_verified": true,
     "tags": [
       "UAV integration",
@@ -1730,7 +1730,7 @@
       },
       {
         "src": "media/arrow-x4/hands-on-checks.jpg",
-        "caption": "Hands-on field checks; identifying background details concealed."
+        "caption": "Hands-on field checks at the prototype."
       },
       {
         "src": "media/arrow-x4/operator-and-prototype.jpg",
