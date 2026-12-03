@@ -1205,29 +1205,59 @@
   {
     "id": "inav-fixed-wing",
     "category": "Air / UAV & UAS",
-    "title": "Volantex Ranger: INAV yaw troubleshooting",
-    "context": "Client engineering support and documentation",
-    "status": "Yaw issue resolved with client support",
-    "problem": "A Volantex Ranger pusher aircraft held level but drifted to the right in stabilised modes. I helped the client investigate and resolve the yaw problem.",
-    "contribution": "Reviewed the INAV configuration, board alignment, compass assumptions, yaw feed-forward and damper settings. Defined corrective checks and the Blackbox evidence needed for the next flight.",
-    "delivery": "Aircraft-specific configuration analysis, ordered corrective checks and Blackbox setup guidance.",
-    "scope": "The yaw issue was resolved through client support, as confirmed by Achraf. The supplied report records the diagnostic reasoning and proposed checks; it does not contain a final post-fix flight log. Client photographs and final-flight recordings will be added when supplied.",
-    "image": "",
-    "caption": "",
+    "title": "Volantex Ranger: remote INAV troubleshooting",
+    "context": "Remote engineering support for a client-owned aircraft",
+    "status": "Configuration review and diagnostic support delivered",
+    "problem": "A client asked me to investigate persistent right yaw on his Volantex Ranger after an INAV firmware upgrade. Later, a more powerful motor made the throttle dependence an important part of our investigation. He owned, built and flew the aircraft; I supported him remotely.",
+    "contribution": "I reviewed his INAV configuration and flight observations, separated control-setup and thrust-line hypotheses, and translated the investigation into bench checks, test questions and Blackbox collection guidance. He carried out the physical changes and flights.",
+    "delivery": "An aircraft-specific diagnostic report, configuration review, remote follow-up and a companion Blackbox setup and log-retrieval guide.",
+    "scope": "The client owned, modified and operated the aircraft. My contribution was remote configuration review, troubleshooting, bench guidance and documentation. The archive includes a client-provided flight/log-review recording, but no final post-fix acceptance log. Proposed changes and inconclusive tests are distinguished from verified results.",
+    "image": "media/inav-ranger/flight-heading.webp",
+    "caption": "A second client flight image from the same report. These are investigation images, not a before-and-after demonstration of a verified repair.",
     "domain": "air",
     "tags": [
-      "INAV",
+      "INAV 8.0.1",
       "Volantex Ranger",
       "SpeedyBee F405 Wing",
-      "Pusher",
-      "Blackbox"
+      "Remote troubleshooting",
+      "Blackbox",
+      "Flight-test review"
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "media/inav-ranger/flight-before.webp",
+        "caption": "Client flight image reproduced from my original diagnostic report. The changing view was part of the yaw-drift discussion; I was supporting the pilot remotely."
+      },
+      {
+        "src": "media/inav-ranger/inav-mixer.webp",
+        "caption": "Servo centres, travel limits, reversal and output assignments in the configuration supplied for review. Historical aircraft settings, not a setup to copy."
+      },
+      {
+        "src": "media/inav-ranger/inav-configuration.webp",
+        "caption": "The client's INAV motor and servo mixer configuration, as reproduced in my report. I reviewed the control sources and output mapping during the investigation."
+      },
+      {
+        "src": "media/inav-ranger/blackbox-setup.webp",
+        "caption": "Blackbox recording configuration shown in the original report. I provided logging and file-retrieval guidance so the client could supply better diagnostic evidence."
+      },
+      {
+        "src": "media/inav-ranger/client-pusher-motor.webp",
+        "caption": "Client-supplied close-up of the upgraded pusher motor, shared during the Ranger investigation. The client performed the installation; I reviewed the thrust-line question remotely."
+      },
+      {
+        "src": "media/inav-ranger/client-mount-side.webp",
+        "caption": "Client photograph of the motor and its mounting interface. We discussed the mounting angle as one possible contributor to throttle-dependent yaw, not as a proven root cause."
+      },
+      {
+        "src": "media/inav-ranger/client-thrust-line.webp",
+        "caption": "Client photograph showing the motor, propeller and mounting geometry. This was physical evidence for the remote discussion; I did not build or adjust this installation."
+      }
+    ],
     "papers": [
       "inav-fixed-wing",
       "inav-ranger-blackbox"
     ],
-    "photo_verified": false,
+    "photo_verified": true,
     "work_samples": [
       {
         "src": "media/documents/inav-fixed-wing-1.webp",

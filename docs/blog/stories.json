@@ -293,25 +293,80 @@
   {
     "id": "ranger-inav-yaw-investigation",
     "case": "inav-fixed-wing",
-    "title": "The Ranger held level, but kept turning right",
-    "intro": "Working through a fixed-wing yaw problem with the client, one configuration check at a time.",
+    "title": "A client-owned Ranger, a throttle-dependent turn, and a remote investigation",
+    "intro": "A client contacted me about a Ranger that had flown well before an INAV firmware upgrade. I reviewed his configuration, helped him check modes and logging, and followed the evidence as the discussion moved to throttle-dependent yaw and the upgraded motor. He carried out every physical change and flight.",
     "sections": [
       [
-        "Start with the behaviour",
-        "The Volantex Ranger was a pusher fixed wing running INAV. The client reported that it held level in stabilised modes but continued yawing to the right, with left rudder needed to counter the turn. Keeping the wings level had not solved the heading problem."
+        "Start with what the pilot actually observed",
+        "The client reported more than 100 previous flights and said the right-yaw issue appeared after moving from INAV 6 to version 8. The supplied CLI identifies INAV 8.0.1. I began with his existing setup rather than treating it as a new build. Later, after fitting a more powerful motor, he described a stronger bias at higher throttle and less yaw at a low cruise setting. These were the pilot's observations, used to plan checks rather than to declare a root cause.",
+        [
+          {
+            "src": "media/inav-ranger/flight-before.webp",
+            "caption": "Client flight image reproduced from my original diagnostic report. The changing view was part of the yaw-drift discussion; I was supporting the pilot remotely."
+          }
+        ]
       ],
       [
-        "Separate the possible causes",
-        "I reviewed the configuration rather than treating every turn as a PID problem. The report identifies board-alignment offsets, the magnetometer configuration and strong yaw feed-forward as points to investigate. Rudder direction, control authority and the pusher thrust line were also part of the diagnosis. These were hypotheses to test, not five independently proven faults."
+        "Review the aircraft as a connected control system",
+        "I reviewed the SpeedyBee F405 Wing / INAV configuration, including servo centres, reversal, travel, mixer sources, alignment assumptions and yaw-control settings. My report listed possible influences and an ordered check plan. Those were hypotheses for this particular aircraft, not independently proven faults or a universal INAV tuning recipe.",
+        [
+          {
+            "src": "media/inav-ranger/inav-mixer.webp",
+            "caption": "Servo centres, travel limits, reversal and output assignments in the configuration supplied for review. Historical aircraft settings, not a setup to copy."
+          },
+          {
+            "src": "media/inav-ranger/inav-configuration.webp",
+            "caption": "The client's INAV motor and servo mixer configuration, as reproduced in my report. I reviewed the control sources and output mapping during the investigation."
+          }
+        ]
       ],
       [
-        "Make the next test useful",
-        "I prepared an ordered set of checks so the client could isolate one influence at a time. A separate Blackbox guide explained how to prepare the recorder and retrieve the next log. The two documents are visible below, alongside the reasoning they supported. Their settings belong to this aircraft and are not a universal fixed-wing configuration."
+        "Review the client's physical installation",
+        "The client shared these photographs of his upgraded pusher motor. I used the available configuration and images to discuss thrust-line alignment, manual rudder authority and possible throttle compensation. He measured and changed the installation himself. A photograph can show the assembly, but it cannot establish its in-flight effect without a controlled comparison.",
+        [
+          {
+            "src": "media/inav-ranger/client-pusher-motor.webp",
+            "caption": "Client-supplied close-up of the upgraded pusher motor, shared during the Ranger investigation. The client performed the installation; I reviewed the thrust-line question remotely."
+          },
+          {
+            "src": "media/inav-ranger/client-mount-side.webp",
+            "caption": "Client photograph of the motor and its mounting interface. We discussed the mounting angle as one possible contributor to throttle-dependent yaw, not as a proven root cause."
+          },
+          {
+            "src": "media/inav-ranger/client-thrust-line.webp",
+            "caption": "Client photograph showing the motor, propeller and mounting geometry. This was physical evidence for the remote discussion; I did not build or adjust this installation."
+          }
+        ]
       ],
       [
-        "Keep the outcome tied to the evidence",
-        "I helped the client resolve the yaw issue. The documents shown here preserve the investigation and support work; they do not include a final post-fix flight log. Matching client photographs and flight recordings will be added when available, so another aircraft is not used as a substitute."
+        "Keep mechanical bias and mixer compensation separate",
+        "We discussed the pusher motor's thrust line and the client's motor-angle changes, alongside the possibility of throttle-to-rudder compensation. I clarified that this meant a throttle-related correction, not an aileron-to-rudder mix, and asked for bench checks before another flight. A later message reported that the proposed mix did not preserve the expected rudder behaviour during a bench test. It was therefore not a flight-validated solution. Physical adjustments remained the client's work."
+      ],
+      [
+        "Turn remote support into repeatable checks",
+        "I helped separate a heading modifier from an active navigation mode and clarified what evidence was needed for return-to-home and landing behaviour. Low-battery landing logic was discussed as a future request, not a feature I had validated.\n\nLogging also needed practical follow-up. When the client could not mount an SD card, I compared cards on my own SpeedyBee hardware and provided a Blackbox setup and retrieval guide. We discussed checking that a recording actually existed before relying on the next flight. That bench support was mine; the client's aircraft installation and field tests were his."
+      ],
+      [
+        "Make the next flight produce useful evidence",
+        "I prepared a separate Blackbox setup and retrieval guide, and requested the log, the matching configuration and the pilot's observations together. In follow-up, we discussed a speed plot, earlier tuning and a windy flight that did not give a clean comparison. A speed or map overlay alone could not establish a control-loop fault. The practical contribution was to make the next test more traceable: which configuration was flown, what changed and when the unwanted behaviour appeared.",
+        [
+          {
+            "src": "media/inav-ranger/blackbox-setup.webp",
+            "caption": "Blackbox recording configuration shown in the original report. I provided logging and file-retrieval guidance so the client could supply better diagnostic evidence."
+          }
+        ]
+      ],
+      [
+        "Keep the aircraft and the outcome correctly attributed",
+        "I delivered an aircraft-specific diagnostic report, a Blackbox collection guide and remote follow-up. The report images, motor photographs and client-supplied recording below document that work. The complete client-supplied recording is shown as one video. The location map and desktop taskbar have been removed from the web copies. Separate glider, Cessna and VTOL discussions are outside this Ranger case. The available record does not establish a final acceptance flight."
       ]
+    ],
+    "date": "2025-10",
+    "images": [
+      {
+        "src": "media/inav-ranger/flight-heading.webp",
+        "caption": "A second client flight image from the same report. These are investigation images, not a before-and-after demonstration of a verified repair."
+      }
     ]
   },
   {

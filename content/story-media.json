@@ -222,5 +222,15 @@
       "caption": "Longer unbroken sequence ending with an overturn. This is not presented as the later two-battery flight.",
       "audio": "Original sound retained"
     }
+  ],
+  "inav-fixed-wing": [
+    {
+      "file": "media/inav-ranger/ranger-flight-review.mp4",
+      "poster": "media/inav-ranger/ranger-flight-review.jpg",
+      "title": "Client flight and Blackbox review",
+      "duration": 87.23,
+      "date": "October 2025",
+      "caption": "The complete client-provided 87-second INAV Blackbox/FPV review recording. The client flew the aircraft; I supported the troubleshooting remotely. Location map removed; original audio track retained. Investigation evidence, without a final repair-validation claim."
+    }
   ]
 }

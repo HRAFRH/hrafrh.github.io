@@ -2,6 +2,14 @@
 from pathlib import Path
 import json,html,re
 ROOT=Path(__file__).resolve().parent;D=ROOT/'docs';A=D/'assets'
+# Restore private source reports only during generation; the final step removes them from docs.
+import shutil
+private_archive=ROOT/'private-source-reports'
+private_manifest=json.loads((private_archive/'manifest.json').read_text(encoding='utf8')) if (private_archive/'manifest.json').exists() else {f.name:'reports/'+f.name for f in private_archive.glob('*.pdf')}
+for source_name,target_rel in private_manifest.items():
+ target=D/target_rel;target.parent.mkdir(parents=True,exist_ok=True)
+ shutil.copy2(private_archive/source_name,target)
+
 data=json.loads((ROOT/'content/projects.json').read_text(encoding='utf-8'))
 papers=json.loads((ROOT/'content/papers.json').read_text(encoding='utf-8'))
 def clean(v):return str(v).replace('\u2014',', ').replace('\u2013','-')
@@ -261,3 +269,7 @@ exec((ROOT/"build_personal_brand.py").read_text(encoding="utf-8"))
 exec((ROOT/"build_story_journal.py").read_text(encoding="utf-8"))
 
 exec((ROOT/'build_new_projects.py').read_text(encoding='utf-8-sig'))
+
+exec((ROOT/'build_inav_case.py').read_text(encoding='utf-8'))
+
+exec((ROOT/'build_private_report_views.py').read_text(encoding='utf-8-sig'))
